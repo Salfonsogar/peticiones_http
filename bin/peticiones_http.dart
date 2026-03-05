@@ -15,11 +15,9 @@ Future<void> main() async {
 
     switch (opcion) {
       case '1':
-        print("Entró en 1");
         await listarUsuarios();
         break;
       case '2':
-        print("Entró en 2");
         await listarUsuarioPorId();
         break;
       case '3':
